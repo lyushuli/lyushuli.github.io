@@ -41,11 +41,13 @@
 
 #### Scholarship and Honor
 
-- <strong>​National Scholarship</strong>​ for Doctoral Students​ (2026)
+- Beijing Merit Student (2026)
 
-- SEGWAY-NINEBOT scholarship (Grand Prize) (2025, Top 0.2%)
+- <strong>​National Scholarship</strong>​ for PhD Students​ (2026)
 
-- Beihang University Outstanding Student Award (2024, 2025)
+- SEGWAY-NINEBOT Scholarship (Grand Prize) (2025, Top 0.2%)
+
+- Beihang University Merit Student (2024, 2025)
 
 - Student Representative of the Freshman Class (School of Automation Science and Electrical Engineering, Beihang University)
 
