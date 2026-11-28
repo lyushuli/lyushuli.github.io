@@ -67,7 +67,7 @@
     <img src="/static/assets/img/distributed-tnse-exp.png" alt="" class="pub-img">
 </div>
 
-- L. Liu, K. Yang, H. Zou, C. Min, <strong>S. Lv</strong>, S. Wang, and Q. Quan (2026). Planar-Sector LOS Guidance for Interception of Agile Targets with Lifting-Wing Quadcopters. <strong>2026 IEEE International Conference on Robotics and Automation (ICRA)</strong>, Vienna. (<strong> Oral Presentation, Best Paper</strong>). [![arXiv](https://img.shields.io/badge/arXiv-b31b1b)](https://arxiv.org/abs/2606.10639)
+- L. Liu, K. Yang, H. Zou, C. Min, <strong>S. Lv</strong>, S. Wang, and Q. Quan (2026). Planar-Sector LOS Guidance for Interception of Agile Targets with Lifting-Wing Quadcopters. <strong>2026 IEEE International Conference on Robotics and Automation (ICRA)</strong>, Vienna. (<strong> Oral Presentation, Best Paper</strong>). [![arXiv](https://img.shields.io/badge/arXiv-b31b1b)](https://arxiv.org/abs/2606.10639) [![IEEE](https://img.shields.io/badge/IEEE-%23007C9B)](https://ieeexplore.ieee.org/abstract/document/11697374/)
 
 
 <div class="image-row">
@@ -84,7 +84,7 @@
 
 #### Submitted
 
-- P. Mao, <strong>S. Lv</strong>, C. Min, Z. Shen, and Q. Quan (2025). An Efficient Real-Time Planning Method for Swarm Robotics Based on an Optimal Virtual Tube. <strong>arXiv preprint arXiv:2505.01380</strong> (Submitted to <i>IEEE Transactions on Robotics</i>, under review).  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b)](https://arxiv.org/abs/2505.01380)
+- P. Mao, <strong>S. Lv</strong>, C. Min, Z. Shen, and Q. Quan (2025). An Efficient Real-Time Planning Method for Swarm Robotics Based on an Optimal Virtual Tube. <strong>arXiv preprint arXiv:2505.01380</strong>.  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b)](https://arxiv.org/abs/2505.01380)
 
 <div class="image-row">
     <img src="/static/assets/img/efficient-mao-sim.png" alt="" class="pub-img">
@@ -105,9 +105,9 @@
     <img src="/static/assets/img/submit-ijr.png" alt="" class="pub-img">
 </div>
 
-- H. Cao, <strong>S. Lv</strong>, Z. Shen, Z. Yan, and Q. Quan. GMM-D-Learning: From Black-Box Dynamics to Stabilizing Neural Control. (Submitted to <strong>Proceedings of the AAAI Conference on Artificial Intelligence 2027</strong>, under review).
+- H. Cao, <strong>S. Lv</strong>, Z. Shen, Z. Yan, and Q. Quan. GMM-D-Learning: From Black-Box Dynamics to Stabilizing Neural Control.
 
-- Z. Chen, <strong>S. Lv</strong>, C. Min, Y. Xu, J. Sun, and Q. Quan. Time-Efficient Iterative Learning Planning for Safety-Critical Dynamic Obstacle Avoidance. (Submitted to <strong>IEEE/ASME Transactions on Mechatronics </strong>, under review). [![arXiv](https://img.shields.io/badge/arXiv-b31b1b)](https://arxiv.org/abs/2609.20435) [![Bilibili](https://img.shields.io/badge/Bilibili-FB7299?logo=bilibili&logoColor=white)](https://b23.tv/BV1MDeu6fE36) [![Code](https://img.shields.io/badge/Code-blue)](https://github.com/WLM-boop/D-ILP)
+- Z. Chen, <strong>S. Lv</strong>, C. Min, Y. Xu, J. Sun, and Q. Quan. Time-Efficient Iterative Learning Planning for Safety-Critical Dynamic Obstacle Avoidance. (Submitted to <strong>IEEE/ASME Transactions on Mechatronics </strong>, major revision). [![arXiv](https://img.shields.io/badge/arXiv-b31b1b)](https://arxiv.org/abs/2609.20435) [![Bilibili](https://img.shields.io/badge/Bilibili-FB7299?logo=bilibili&logoColor=white)](https://b23.tv/BV1MDeu6fE36) [![Code](https://img.shields.io/badge/Code-blue)](https://github.com/WLM-boop/D-ILP)
 
 <div class="image-row">
     <img src="/static/assets/img/dilp-tie-real.png" alt="" class="pub-img">
